@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "echo static site"
+    "build": "mkdir -p dist && cp index.html dist/ && cp AttendX.apk dist/"
   }
 }
